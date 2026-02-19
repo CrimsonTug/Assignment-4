@@ -7,6 +7,7 @@ body {
     background-color: #000000;
 }
 
+/* Container for business card */
 .card {
     width: 3.5in;
     height: 2in;
@@ -16,6 +17,7 @@ body {
     justify-content: center;
 }
 
+/* Top section of the card */
 .top {
     height: 80%;
     background-color:#41484f;
@@ -29,6 +31,7 @@ body {
     margin: 0;
 }
 
+/* QR code styling */
 .qr {
     width: 0.5in;
     height: auto;
@@ -38,6 +41,7 @@ body {
     border-radius: 4px;
 }
 
+/* Bottom section of the card */
 .bottom {
     height: 20%;
     background-image: url('images/texture.jpg');
@@ -71,6 +75,7 @@ body {
     padding-left: 0.8in;
 }
 
+/* Photo styling */
 .photo-column {
     position: absolute;
     height: 100%;
@@ -94,6 +99,7 @@ body {
     margin: 0;
 }
 
+/* Detail link styling */
 .detail-link {
     text-decoration: none;
     color: #1a73e8;
